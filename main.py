@@ -191,12 +191,12 @@ async def translate_text(agent, text, max_turns=5):
 # ----------------------------
 def main():
     st.set_page_config(
-        page_title="AI Translation Assistant - Muhammad Maaz",
+        page_title="AI Translator Assistant - Muhammad Maaz",
         page_icon="🌐",
         layout="wide",
     )
 
-    st.title("🌐 AI Translation Assistant")
+    st.title("🌐 AI Translator Assistant")
     st.markdown("**By Muhammad Maaz**")
     st.markdown("Translate text between English and Urdu using AI agents")
 
